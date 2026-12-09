@@ -145,3 +145,5 @@ body:before{content:'';position:fixed;inset:0;z-index:80;pointer-events:none;bac
 @keyframes orbit-three{from{transform:rotateX(-60deg) rotateY(0deg) rotateZ(0deg)}to{transform:rotateX(-60deg) rotateY(0deg) rotateZ(360deg)}}
 @keyframes orbit-failsafe{to{visibility:hidden;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){.orbit-loader{display:none}}
+/* Designer credit beside the copyright line */
+.footer-bottom .footer-meta{align-items:center;column-gap:18px;row-gap:0}.site-credit a{color:var(--text,#fff);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;transition:opacity .2s}.site-credit a:hover{opacity:.75}
